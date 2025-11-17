@@ -172,3 +172,190 @@ Este documento describe los requerimientos funcionales y no funcionales para el 
 | **Fuente** | Voluntarios / ONG |
 | **Criterios de Aceptación** | - Incluir nombre, horas y actividades. <br> - Firma digital. <br> - Descargar PDF. <br> - Fecha automática. |
 
+# 2. Requerimientos No Funcionales (RNF)
+
+Los siguientes requerimientos no funcionales complementan las funcionalidades del sistema y definen condiciones de calidad, seguridad, rendimiento, usabilidad y restricciones técnicas que la Plataforma de Registro de Voluntariado debe cumplir.
+
+---
+
+## 2.1 Rendimiento y Escalabilidad
+
+### RNF 1 — Tiempo de respuesta
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-REN-001 |
+| **Título** | Tiempo de respuesta |
+| **Descripción** | Las páginas principales del sistema deben cargar en un tiempo máximo de 3 segundos bajo carga normal. |
+| **Prioridad** | Alta |
+| **Categoría** | No Funcional — Rendimiento |
+| **Fuente** | Equipo técnico |
+| **Criterios de Aceptación** | - Respuesta ≤ 3 segundos en 90% de las solicitudes. <br> - Pruebas realizadas con 100 usuarios concurrentes. |
+
+---
+
+### RNF 2 — Escalabilidad
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-REN-002 |
+| **Título** | Escalabilidad horizontal |
+| **Descripción** | La arquitectura debe permitir escalar los servicios sin cambios significativos en el código. |
+| **Prioridad** | Media |
+| **Categoría** | No Funcional — Escalabilidad |
+| **Fuente** | Equipo de arquitectura |
+| **Criterios de Aceptación** | - Uso de servicios desacoplados. <br> - Configuración compatible con balanceadores de carga. |
+
+---
+
+## 2.2 Seguridad
+
+### RNF 3 — Cifrado de contraseñas
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-SEG-001 |
+| **Título** | Cifrado seguro de credenciales |
+| **Descripción** | Todas las contraseñas deben almacenarse utilizando algoritmos de hashing robustos. |
+| **Prioridad** | Alta |
+| **Categoría** | No Funcional — Seguridad |
+| **Fuente** | Política de seguridad ONG |
+| **Criterios de Aceptación** | - Uso de BCrypt o equivalente. <br> - No almacenar contraseñas en texto plano. |
+
+---
+
+### RNF 4 — Control de acceso
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-SEG-002 |
+| **Título** | Control basado en roles (RBAC) |
+| **Descripción** | Accesos y acciones deben estar limitados según el rol del usuario. |
+| **Prioridad** | Alta |
+| **Categoría** | No Funcional — Seguridad |
+| **Fuente** | Administrador ONG |
+| **Criterios de Aceptación** | - Voluntarios no pueden editar actividades. <br> - Solo administradores pueden gestionar roles. <br> - Auditoría de acciones críticas. |
+
+---
+
+### RNF 5 — Protección de datos
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-SEG-003 |
+| **Título** | Protección de datos sensibles |
+| **Descripción** | Los datos personales deben ser manejados siguiendo estándares de protección de información. |
+| **Prioridad** | Alta |
+| **Categoría** | No Funcional — Seguridad |
+| **Fuente** | Normativa de datos |
+| **Criterios de Aceptación** | - Comunicación cifrada mediante HTTPS. <br> - Políticas de retención de datos configuradas. |
+
+---
+
+## 2.3 Usabilidad
+
+### RNF 6 — Interfaz intuitiva
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-USA-001 |
+| **Título** | Interfaz UI/UX accesible |
+| **Descripción** | La plataforma debe ser intuitiva y fácil de usar incluso para personas sin conocimientos técnicos. |
+| **Prioridad** | Media |
+| **Categoría** | No Funcional — Usabilidad |
+| **Fuente** | Voluntarios |
+| **Criterios de Aceptación** | - Formularios con validaciones visibles. <br> - Navegación clara entre módulos. <br> - Etiquetas y mensajes comprensibles. |
+
+---
+
+### RNF 7 — Accesibilidad
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-USA-002 |
+| **Título** | Cumplimiento básico de accesibilidad |
+| **Descripción** | La UI debe cumplir criterios mínimos de accesibilidad para usuarios con dificultades visuales. |
+| **Prioridad** | Media |
+| **Categoría** | No Funcional — Accesibilidad |
+| **Fuente** | Lineamientos ONG |
+| **Criterios de Aceptación** | - Contraste adecuado. <br> - Navegación mediante teclado. <br> - Etiquetas ARIA en formularios. |
+
+---
+
+## 2.4 Confiabilidad y Disponibilidad
+
+### RNF 8 — Disponibilidad mínima
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-CON-001 |
+| **Título** | Disponibilidad del sistema |
+| **Descripción** | El sistema debe estar disponible al menos el 95% del tiempo. |
+| **Prioridad** | Alta |
+| **Categoría** | No Funcional — Confiabilidad |
+| **Fuente** | Dirección ONG |
+| **Criterios de Aceptación** | - No más de 1.5 días de caída por mes. <br> - Registro de incidentes. |
+
+---
+
+### RNF 9 — Recuperación ante fallos
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-CON-002 |
+| **Título** | Recuperación ante errores |
+| **Descripción** | El sistema debe recuperarse en un máximo de 2 minutos después de fallos menores. |
+| **Prioridad** | Media |
+| **Categoría** | No Funcional — Confiabilidad |
+| **Fuente** | Equipo técnico |
+| **Criterios de Aceptación** | - Logs detallados disponibles. <br> - Reinicio automático del servicio. |
+
+---
+
+## 2.5 Compatibilidad
+
+### RNF 10 — Navegadores soportados
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-COM-001 |
+| **Título** | Compatibilidad con navegadores |
+| **Descripción** | La plataforma debe funcionar correctamente en los navegadores modernos. |
+| **Prioridad** | Media |
+| **Categoría** | No Funcional — Compatibilidad |
+| **Fuente** | Lineamientos del proyecto |
+| **Criterios de Aceptación** | - Compatibilidad con Chrome, Edge y Firefox. <br> - Responsive en dispositivos móviles. |
+
+---
+
+## 2.6 Mantenibilidad
+
+### RNF 11 — Código mantenible
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-MAN-001 |
+| **Título** | Buenas prácticas de desarrollo |
+| **Descripción** | El código debe estructurarse siguiendo principios de ingeniería de software. |
+| **Prioridad** | Media |
+| **Categoría** | No Funcional — Mantenibilidad |
+| **Fuente** | Equipo de desarrollo |
+| **Criterios de Aceptación** | - Uso de arquitectura por capas. <br> - Documentación de clases y métodos esenciales. <br> - Pruebas unitarias mínimas del 60%. |
+
+---
+
+## 2.7 Restricciones Técnicas
+
+### RNF 12 — Restricción de tecnologías
+
+| Campo | Detalle |
+|--------|---------|
+| **ID** | VOL-RNF-TEC-001 |
+| **Título** | Tecnologías del proyecto |
+| **Descripción** | El desarrollo debe realizarse exclusivamente con la pila tecnológica aprobada. |
+| **Prioridad** | Alta |
+| **Categoría** | No Funcional — Restricción |
+| **Fuente** | Arquitectura ONG |
+| **Criterios de Aceptación** | - Backend en Java + Spring Boot. <br> - Base de datos MySQL o PostgreSQL. <br> - Frontend con Thymeleaf. |
+
+
