@@ -1,6 +1,6 @@
 # 📚 Documentación
 
-- [Levantamiento De Requerimientos ParkiYa](./Levantamiento-De-Requerimientos-ParkiYa)
+- [Levantamiento De Requerimientos](./Especificación-de-Requerimientos-Plataforma-de-Registro-de-Voluntariado)
 - [Historias De Usuario](./Historias-De-Usuario)
 - [Escenarios de Calidad](./Escenarios-de-Calidad)
 - [Mockups historias de Usuario](./Mockups-Historias-de-Usuario)
