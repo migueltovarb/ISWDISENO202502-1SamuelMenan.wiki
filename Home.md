@@ -91,14 +91,19 @@
 <hr data-start="2358" data-end="2361">
 <h2 data-start="2363" data-end="2395">4. Arquitectura del Sistema</h2>
 <p data-start="2397" data-end="2558">El sistema utiliza una arquitectura basada en capas para garantizar modularidad, mantenibilidad y escalabilidad. Se implementará utilizando Java con Spring Boot.</p>
-<h3 data-start="2560" data-end="2591">4.1 Capas Arquitectónicas</h3>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Capa | Responsabilidad | Tecnologías
 -- | -- | --
 Presentación | Formularios, vistas, paneles administrativos, componentes UI. | Spring MVC, Thymeleaf, HTML5, CSS
 Servicios | Lógica del negocio, validaciones, asignaciones, notificaciones. | Spring Boot, Spring Mail
 Persistencia | Gestión de entidades, consultas, acceso a datos. | Spring Data JPA, Hibernate, MySQL/PostgreSQL
 Infraestructura | Seguridad, despliegue, entorno, comunicación. | Spring Security, Docker, HTTPS
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 </div></div>
 <hr data-start="3115" data-end="3118">
