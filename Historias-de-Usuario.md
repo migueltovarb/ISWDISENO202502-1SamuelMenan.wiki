@@ -174,23 +174,4 @@ Este documento describe las historias de usuario necesarias para el desarrollo d
 **Story Points:** 3  
 **Prioridad:** Alta  
 
----
 
-## 2.5 Certificados
-
-### US-010 — Generar certificado
-
-**ID:** US-010  
-**Como:** Voluntario  
-**Quiero:** Generar un certificado de participación  
-**Para:** Acreditar mis horas y actividades cumplidas  
-
-**Criterios de aceptación**
-- Certificado en PDF descargable  
-- Incluye nombre, horas, fechas, actividades  
-- Firma digital y sello de la ONG  
-
-**Story Points:** 8  
-**Prioridad:** Alta  
-
----
