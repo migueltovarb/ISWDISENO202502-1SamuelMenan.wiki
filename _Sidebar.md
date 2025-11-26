@@ -3,7 +3,7 @@
 - [Levantamiento De Requerimientos](./Especificación-de-Requerimientos-Plataforma-de-Registro-de-Voluntariado)
 - [Historias De Usuario](./Historias-De-Usuario)
 - [Escenarios de Calidad](./Escenarios-de-Calidad)
-- [Mockups historias de Usuario](./Mockups-Historias-de-Usuario)
+- [Casos de Uso](./Casos-de-Uso)
 
 ---
 
@@ -18,12 +18,4 @@
 
 ---
 
-# 🧪 Casos de Uso
 
-- [Casos de Uso](./Casos-de-Uso)
-
----
-
-# 📝 Especificación
-
-- [Especificación de Requerimientos Plataforma](./Especificacion-de-Requerimientos-Plataforma)
