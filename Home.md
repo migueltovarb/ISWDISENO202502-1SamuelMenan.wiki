@@ -120,9 +120,10 @@ El sistema utiliza una arquitectura por capas para asegurar modularidad y manten
 ## 7. Tecnologías a Utilizar
 - Java 17+  
 - Spring Boot  
-- Spring Data JPA  
-- Spring Security  
-- Spring Mail  
-- Thymeleaf  
-- MySQL o PostgreSQL  
+- MongoDB
+- React
+- TypeScript
+
+ 
+
 
