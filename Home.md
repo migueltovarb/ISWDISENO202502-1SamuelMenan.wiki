@@ -59,10 +59,10 @@ El sistema utiliza una arquitectura por capas para asegurar modularidad y manten
 
 | Capa          | Responsabilidad                                                         | Tecnologías                                   |
 |---------------|-------------------------------------------------------------------------|-----------------------------------------------|
-| Presentación  | Formularios, vistas, paneles administrativos, componentes UI            | Spring MVC, Thymeleaf, HTML5, CSS             |
+| Presentación  | Formularios, vistas, paneles administrativos, componentes UI            | React, TypeScript, Tailwind       |
 | Servicios     | Lógica del negocio, validaciones, asignaciones, notificaciones          | Spring Boot, Spring Mail                      |
-| Persistencia  | Gestión de entidades, consultas, acceso a datos                         | Spring Data JPA, Hibernate, MySQL/PostgreSQL  |
-| Infraestructura | Seguridad, despliegue, entorno, comunicación                          | Spring Security, Docker, HTTPS                |
+| Persistencia  | Gestión de entidades, consultas, acceso a datos                         | MongoDB  |
+| Infraestructura | Seguridad, despliegue, entorno, comunicación                          |                |
 
 ---
 
