@@ -1,1 +1,1 @@
-![Context Diagram Template](https://github.com/user-attachments/assets/e98d6ae2-9698-4b40-a5a3-8e0d0d472cb4)
+<img width="1132" height="253" alt="image" src="https://github.com/user-attachments/assets/a487205a-8c48-45ea-b500-49725e21eb35" />
